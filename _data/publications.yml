@@ -10,9 +10,7 @@
     Safety-Critical Whole-Body Control for Humanoid Robots via Input-to-State Safe
     Control Barrier Functions
   authors: "**K. Lee**, S. Park, G. Park, M.-J. Kim, and J. Park"
-  venue: >-
-    International Journal of Control, Automation, and Systems (IJCAS),
-    published online
+  venue: "International Journal of Control, Automation, and Systems"
   year: 2026
   type: Journal
   url: "https://doi.org/10.1007/s12555-026-00223-2"
@@ -65,7 +63,7 @@
     Real-Time Whole-Body Model Predictive Control for Versatile 3D Bipedal Locomotion
     via Novel Kino-Dynamic Model
   authors: "J. Kim, **K. Lee**, S. Park, and J. Park"
-  venue: "IEEE Access"
+  venue: "IEEE Access, vol. 13, pp. 160755–160766"
   year: 2025
   type: Journal
   url: "https://doi.org/10.1109/ACCESS.2025.3602063"
