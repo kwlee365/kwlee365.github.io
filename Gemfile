@@ -1,8 +1,4 @@
 source "https://rubygems.org"
 
-gem "ffi", "1.15.5"
-
-group :jekyll_plugins do
-  gem "github-pages"
-  gem "jekyll-include-cache"
-end
+# Mirrors what GitHub Pages builds with, so a local preview matches the site.
+gem "github-pages", "~> 233", group: :jekyll_plugins
