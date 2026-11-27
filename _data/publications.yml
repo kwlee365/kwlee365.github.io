@@ -102,13 +102,13 @@
   authors: "G. Park, **K. Lee**, S. Park, J. R. Cha, and J. Park"
   venue: >-
     IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS),
-    to appear
+    pp. 8001–8008
   year: 2026
   type: Conference
-  url: "https://dyros.snu.ac.kr/wp-content/uploads/2026/08/IROS26_gyeongjaePARK.pdf"
+  url: "https://doi.org/10.1109/IROS61738.2026.11776310"
   links:
-    - text: PDF
-      url: "https://dyros.snu.ac.kr/wp-content/uploads/2026/08/IROS26_gyeongjaePARK.pdf"
+    - text: DOI
+      url: "https://doi.org/10.1109/IROS61738.2026.11776310"
 
 - title: >-
     Whole-Body Model Predictive Control with Swing Foot Motion Guidance for
