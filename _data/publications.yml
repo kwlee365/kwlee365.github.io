@@ -10,11 +10,15 @@
     Safety-Critical Whole-Body Control for Humanoid Robots via Input-to-State Safe
     Control Barrier Functions
   authors: "**K. Lee**, S. Park, G. Park, M.-J. Kim, and J. Park"
-  venue: "International Journal of Control, Automation and Systems (IJCAS), to appear"
+  venue: >-
+    International Journal of Control, Automation, and Systems (IJCAS),
+    published online
   year: 2026
   type: Journal
-  url: "https://arxiv.org/abs/2605.25546"
+  url: "https://doi.org/10.1007/s12555-026-00223-2"
   links:
+    - text: DOI
+      url: "https://doi.org/10.1007/s12555-026-00223-2"
     - text: arXiv
       url: "https://arxiv.org/abs/2605.25546"
     - text: Website
