@@ -7,6 +7,20 @@
 
 # ----- Journal -----------------------------------------------------------
 - title: >-
+    Phase-based Nonlinear Model Predictive Control for Humanoid Walking Stabilization
+    with Single and Double Support Time Adjustments
+  authors: "**K. Lee**, G. Park, M.-J. Kim, and J. Park"
+  venue: "International Journal of Control, Automation, and Systems (to appear)"
+  year: 2026
+  type: Journal
+  url: "https://arxiv.org/abs/2506.03856"
+  links:
+    - text: arXiv
+      url: "https://arxiv.org/abs/2506.03856"
+  videos:
+    - id: "8drBIHnn3zg"
+
+- title: >-
     Safety-Critical Whole-Body Control for Humanoid Robots via Input-to-State Safe
     Control Barrier Functions
   authors: "**K. Lee**, S. Park, G. Park, M.-J. Kim, and J. Park"
@@ -183,17 +197,3 @@
       url: "https://psh0823.github.io/dodger-homepage/"
   videos:
     - id: "x0d8ObQcxc8"
-
-- title: >-
-    Phase-based Nonlinear Model Predictive Control for Humanoid Walking Stabilization
-    with Single and Double Support Time Adjustments
-  authors: "**K. Lee**, G. Park, M.-J. Kim, and J. Park"
-  venue: "arXiv preprint arXiv:2506.03856"
-  year: 2025
-  type: Preprint
-  url: "https://arxiv.org/abs/2506.03856"
-  links:
-    - text: arXiv
-      url: "https://arxiv.org/abs/2506.03856"
-  videos:
-    - id: "8drBIHnn3zg"
