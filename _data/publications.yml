@@ -131,6 +131,8 @@
   links:
     - text: DOI
       url: "https://doi.org/10.1109/IROS61738.2026.11776310"
+  videos:
+    - id: "fXeKsdLFGjI"
 
 - title: >-
     Whole-Body Model Predictive Control with Swing Foot Motion Guidance for
@@ -171,6 +173,8 @@
   links:
     - text: DOI
       url: "https://doi.org/10.1109/ICRA55743.2025.11128625"
+  videos:
+    - id: "n8nqj3QHAhg"
 
 - title: >-
     Balance Control of Humanoid Robots Using Control Barrier Functions for
