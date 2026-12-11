@@ -7,6 +7,16 @@
 
 # ----- Journal -----------------------------------------------------------
 - title: >-
+    Design of a High-Payload Humanoid Platform for Precision Tool Manipulation
+  authors: >-
+    S. You, E. Sung, J. Kim, S. Hur, **K. Lee**, J. Cha, J. Shin, M. Kim, D. Kim,
+    J. Kim, G. Park, H. Lee, and J. Park
+  venue: "International Journal of Precision Engineering and Manufacturing (to appear)"
+  year: 2026
+  type: Journal
+  # DOI 10.1093/ijpem/afhag024 not live yet: add url + DOI link once it resolves
+
+- title: >-
     Phase-based Nonlinear Model Predictive Control for Humanoid Walking Stabilization
     with Single and Double Support Time Adjustments
   authors: "**K. Lee**, G. Park, M.-J. Kim, and J. Park"
