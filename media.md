@@ -30,6 +30,9 @@ permalink: /media/
       <span class="pill"><i class="fas fa-newspaper"></i> Article</span>
       {%- endif %}
     </div>
+    {%- if m.videos %}
+    {% include videos.html videos=m.videos label=m.title %}
+    {%- endif %}
   </li>
   {%- endif -%}
   {%- endfor %}
