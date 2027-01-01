@@ -6,19 +6,30 @@ title: About
 <h1>About me</h1>
 
 <p class="lead">
-I’m a <strong>Ph.D. candidate</strong> in the
+I am a <strong>Ph.D. candidate</strong> in the
 <a href="https://gsai.snu.ac.kr/">Intelligence and Information</a> program at
-<strong>Seoul National University</strong>, affiliated with the
-<a href="https://dyros.snu.ac.kr/">Dynamic Robotic Systems Lab (DYROS)</a> at SNU
-and the
+<strong>Seoul National University (SNU)</strong>, advised by
+<a href="https://scholar.google.com/citations?user=XtKmE78AAAAJ&amp;hl=ko&amp;oi=ao">Prof. Jaeheung Park</a>
+in the <a href="https://dyros.snu.ac.kr/">Dynamic Robotic Systems Lab (DYROS)</a>.
+I also work with
+<a href="https://scholar.google.com/citations?user=g3tJiEoAAAAJ&amp;hl=ko&amp;oi=ao">Dr. Yisoo Lee</a>
+in the
 <a href="https://sites.google.com/view/kist-arc/home/?pli=1&amp;authuser=0">Advanced Robot Control Lab (ARC)</a>
 at KIST.
 </p>
 
 <p>
-My research interests include humanoid locomotion and whole-body control,
-safety-critical humanoid control, and reducing the sim-to-real gap for robust
-real-world robot deployment.
+I work on making humanoid robots safe and robust in the real world. I focus on
+whole-body control for humanoid locomotion and manipulation, leveraging
+model-based methods (e.g., model predictive control, control barrier functions)
+and learning-based methods (e.g., reinforcement learning), together with system
+identification to reduce the sim-to-real gap, with applications to real humanoid
+platforms such as <a href="/robots/">TOCABI, P&#8209;73, and KAPEX</a>.
+</p>
+
+<p>
+I received my bachelor's degree (Summa Cum Laude) in Mechanical Engineering from
+Inha University.
 </p>
 
 <h1>Affiliations</h1>
