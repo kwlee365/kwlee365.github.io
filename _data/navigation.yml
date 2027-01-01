@@ -5,5 +5,7 @@ main:
     url: /publications/
   - title: Projects
     url: /projects/
+  - title: Robots
+    url: /robots/
   - title: Media
     url: /media/

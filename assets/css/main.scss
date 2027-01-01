@@ -391,6 +391,17 @@ a.pill { transition: all 0.2s ease; }
 a.pill:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
 .pill.plain { background: transparent; border-color: var(--rule); color: var(--text-muted); font-weight: 400; }
 
+/* ---------- Robots page ---------- */
+.robot-work { margin: 0.4rem 0 0.2rem; }
+.robot-label {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin: 0.7rem 0 0;
+}
+.card ul li .fa-star { color: var(--accent); font-size: 0.75rem; margin-right: 0.2rem; }
+
 /* ---------- Click-to-play video ---------- */
 /* A thumbnail stands in for the player until it is clicked, so visiting the
    page does not pull in YouTube's iframe (or its cookies) for every paper. */

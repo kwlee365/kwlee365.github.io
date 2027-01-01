@@ -1,0 +1,67 @@
+# Humanoid robots shown on /robots/, most recent first.
+#   orgs:   developer labs/companies, each {text, url}
+#   work:   what I did on the platform, shown as tags
+#   highlights: one-line achievements; `url` is optional
+#   papers: the start of a title in _data/publications.yml; the page looks the
+#           paper up there, so its link and year stay in one place
+#   videos / images: same fields as _data/projects.yml
+
+- name: KAPEX
+  when: "2026.10 – Present"
+  orgs:
+    - text: KIST ARC
+      url: "https://sites.google.com/view/kist-arc/home/"
+    - text: KIST AIR Lab
+      url: "https://sites.google.com/view/kist-airlab"
+  work:
+    - RL-based Locomotion
+    - Whole-Body Control
+    - System Identification
+  videos:
+    - id: "GJuijS5w3gI"
+    - id: "nK1mehLySyg"
+
+- name: P-73
+  when: "2025.10 – 2026.06"
+  orgs:
+    - text: SNU DYROS
+      url: "https://dyros.snu.ac.kr/"
+    - text: BlueRobin
+      url: "https://www.bluerobin.co.kr/EN/index.php"
+  work:
+    - System Identification
+    - State Estimation
+    - Whole-Body Dynamics Control
+    - Whole-Body Teleoperation
+    - RL-based Locomotion
+  highlights:
+    - text: "Live demonstration at CES 2026 (HUMANOID M.AX Alliance)"
+      url: "/projects/"
+  papers:
+    - "Design of a High-Payload Humanoid Platform"
+    - "Contact Force Estimation-Guided Reinforcement Learning"
+  videos:
+    - id: "WV9IMeJSClo"
+    - id: "VUrm83OZvyA"
+  images:
+    - src: "/assets/images/ces2026/1-booth.jpg"
+      alt: "The P-73 humanoid on the BlueRobin stand at CES 2026"
+
+- name: TOCABI
+  full_name: "TOrque Controlled compliAnt BIped"
+  when: "2022.08 – 2026.09"
+  orgs:
+    - text: SNU DYROS
+      url: "https://dyros.snu.ac.kr/"
+  work:
+    - Model-based Humanoid Control
+    - Nonlinear Model Predictive Control
+    - Whole-Body Dynamics Control
+  papers:
+    - "Safety-Critical Whole-Body Control for Humanoid Robots"
+    - "Phase-based Nonlinear Model Predictive Control"
+    - "Real-Time Whole-Body Model Predictive Control"
+    - "A Model Predictive Capture Point Control Framework"
+  videos:
+    - id: "CL3e6qg7Mxk"
+    - id: "hKhIB-pB-i8"
