@@ -4,10 +4,10 @@
 #   highlights: one-line achievements; `url` is optional
 #   papers: the start of a title in _data/publications.yml; the page looks the
 #           paper up there, so its link and year stay in one place
-#   videos / images: same fields as _data/projects.yml
+#   images: same fields as _data/projects.yml
 
 - name: KAPEX
-  when: "2026.10 – Present"
+  when: "2026.09 – Present"
   orgs:
     - text: KIST ARC
       url: "https://sites.google.com/view/kist-arc/home/"
@@ -17,9 +17,6 @@
     - RL-based Locomotion
     - Whole-Body Control
     - System Identification
-  videos:
-    - id: "GJuijS5w3gI"
-    - id: "nK1mehLySyg"
   images:
     - src: "/assets/images/robots/kapex.jpg"
       alt: "Working on the KAPEX humanoid at KIST"
@@ -43,9 +40,6 @@
   papers:
     - "Design of a High-Payload Humanoid Platform"
     - "Contact Force Estimation-Guided Reinforcement Learning"
-  videos:
-    - id: "WV9IMeJSClo"
-    - id: "VUrm83OZvyA"
   images:
     - src: "/assets/images/robots/p73.jpg"
       alt: "With the P-73 humanoid at the CES 2026 booth"
@@ -65,9 +59,6 @@
     - "Phase-based Nonlinear Model Predictive Control"
     - "Real-Time Whole-Body Model Predictive Control"
     - "A Model Predictive Capture Point Control Framework"
-  videos:
-    - id: "CL3e6qg7Mxk"
-    - id: "hKhIB-pB-i8"
   images:
     - src: "/assets/images/robots/tocabi.jpg"
       alt: "Working on the legs of the TOCABI humanoid"

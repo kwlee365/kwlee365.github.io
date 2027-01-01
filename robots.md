@@ -44,9 +44,6 @@ permalink: /robots/
     {%- if r.images %}
     {% include gallery.html images=r.images %}
     {%- endif %}
-    {%- if r.videos %}
-    {% include videos.html videos=r.videos label=r.name %}
-    {%- endif %}
   </li>
 {%- endfor %}
 </ul>
