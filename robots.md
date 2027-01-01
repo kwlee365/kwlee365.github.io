@@ -9,7 +9,14 @@ permalink: /robots/
 {%- for r in site.data.robots %}
   <li class="card">
     <div class="entry-head">
-      <p class="card-title">{{ r.name }}</p>
+      <p class="card-title">
+        {%- if r.url -%}
+        <a class="ilink" href="{{ r.url | escape }}" target="_blank" rel="noopener">{{ r.name }}</a>
+        {%- else -%}
+        {{ r.name }}
+        {%- endif -%}
+        {%- if r.full_name %} <span class="robot-fullname">({{ r.full_name }})</span>{% endif -%}
+      </p>
       <span class="entry-when">{{ r.when }}</span>
     </div>
     {%- if r.images %}
@@ -17,14 +24,15 @@ permalink: /robots/
     {% include gallery.html images=r.images %}
     </div>
     {%- endif %}
-    {%- if r.full_name %}<p class="card-sub">{{ r.full_name }}</p>{% endif %}
     <p class="card-sub"><i class="fas fa-building-columns"></i>
       {% for o in r.orgs %}<a href="{{ o.url | escape }}" target="_blank" rel="noopener">{{ o.text }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}
     </p>
     {%- if r.work %}
-    <div class="pill-row robot-work">
-      {%- for w in r.work %}<span class="pill plain">{{ w }}</span>{% endfor %}
-    </div>
+    <ul class="robot-work">
+      {%- for w in r.work %}
+      <li>{{ w }}</li>
+      {%- endfor %}
+    </ul>
     {%- endif %}
     {%- if r.highlights %}
     <ul class="robot-highlights">
@@ -40,7 +48,7 @@ permalink: /robots/
       {%- for key in r.papers %}
       {%- for pub in site.data.publications %}
       {%- if pub.title contains key %}
-      <li>{% if pub.url %}<a href="{{ pub.url | escape }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %} ({{ pub.year }})</li>
+      <li>{% if pub.url %}<a href="{{ pub.url | escape }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %} ({{ pub.short | default: pub.year }})</li>
       {%- endif %}
       {%- endfor %}
       {%- endfor %}

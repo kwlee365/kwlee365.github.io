@@ -392,7 +392,8 @@ a.pill:hover { background: var(--accent); color: #fff; border-color: var(--accen
 .pill.plain { background: transparent; border-color: var(--rule); color: var(--text-muted); font-weight: 400; }
 
 /* ---------- Robots page ---------- */
-.robot-work { margin: 0.4rem 0 0.2rem; }
+.card ul.robot-work { margin: 0.5rem 0 0.3rem; }
+.robot-fullname { font-weight: 400; color: var(--text-muted); }
 .robot-label {
   font-family: var(--sans);
   font-size: 0.8rem;

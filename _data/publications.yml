@@ -1,6 +1,7 @@
 # Mirrors the Google Scholar profile (7AwTJLQAAAAJ).
 # Grouped on /publications/ by `type`, then by `year`.
 #   type:  Journal | Conference | Preprint
+#   short: venue abbreviation and year, shown on /robots/ (e.g. "IJCAS 2026")
 #   url:   what the title links to (DOI where one exists)
 #   links: extra buttons; each takes an optional `icon` (default fas fa-link)
 #   videos: list of {id, start} — click-to-play players, laid out in a row
@@ -13,6 +14,7 @@
     J. Kim, G. Park, H. Lee, and J. Park
   venue: "International Journal of Precision Engineering and Manufacturing (to appear)"
   year: 2026
+  short: "IJPEM 2026, to appear"
   type: Journal
   # DOI 10.1093/ijpem/afhag024 not live yet: add url + DOI link once it resolves
 
@@ -22,6 +24,7 @@
   authors: "**K. Lee**, G. Park, M.-J. Kim, and J. Park"
   venue: "International Journal of Control, Automation, and Systems (to appear)"
   year: 2026
+  short: "IJCAS 2026, to appear"
   type: Journal
   url: "https://arxiv.org/abs/2506.03856"
   links:
@@ -36,6 +39,7 @@
   authors: "**K. Lee**, S. Park, G. Park, M.-J. Kim, and J. Park"
   venue: "International Journal of Control, Automation, and Systems"
   year: 2026
+  short: "IJCAS 2026"
   type: Journal
   url: "https://doi.org/10.1007/s12555-026-00223-2"
   links:
@@ -59,6 +63,7 @@
     Y. Jo, **K. Lee**, G. Park, S. Lim, J. Shin, H. Choi, S. Park, J. Park, and S. M. Hur
   venue: "The Journal of Korea Robotics Society, vol. 21, no. 3, pp. 269–282"
   year: 2026
+  short: "JKROS 2026"
   type: Journal
   url: "https://doi.org/10.7746/jkros.2026.21.3.269"
   links:
@@ -74,6 +79,7 @@
   authors: "M.-J. Kim, D. Lim, G. Park, **K. Lee**, and J. Park"
   venue: "IEEE Transactions on Robotics, vol. 41, pp. 3297–3316"
   year: 2025
+  short: "T-RO 2025"
   type: Journal
   url: "https://doi.org/10.1109/TRO.2025.3567546"
   links:
@@ -89,6 +95,7 @@
   authors: "J. Kim, **K. Lee**, S. Park, and J. Park"
   venue: "IEEE Access, vol. 13, pp. 160755–160766"
   year: 2025
+  short: "IEEE Access 2025"
   type: Journal
   url: "https://doi.org/10.1109/ACCESS.2025.3602063"
   links:
@@ -100,6 +107,7 @@
     M.-J. Kim, D. Lim, D. Kim, J. Cha, J. Shin, W. Cha, G. Park, **K. Lee**, and J. Park
   venue: "Journal of Institute of Control, Robotics and Systems, vol. 30, no. 4, pp. 412–422"
   year: 2024
+  short: "J. ICROS 2024"
   type: Journal
   url: "https://doi.org/10.5302/J.ICROS.2024.24.0042"
   links:
@@ -111,6 +119,7 @@
   authors: "**K. Lee**, J. Yoon, S. Park, and J. Park"
   venue: "The Journal of Korea Robotics Society, vol. 19, no. 1, pp. 31–38"
   year: 2024
+  short: "JKROS 2024"
   type: Journal
   url: "https://doi.org/10.7746/jkros.2024.19.1.031"
   links:
@@ -126,6 +135,7 @@
     IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS),
     pp. 8001–8008
   year: 2026
+  short: "IROS 2026"
   type: Conference
   url: "https://doi.org/10.1109/IROS61738.2026.11776310"
   links:
@@ -142,6 +152,7 @@
     Institute of Control, Robotics and Systems (ICROS) Annual Conference,
     pp. 580–581
   year: 2026
+  short: "ICROS 2026"
   type: Conference
   url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12952414"
   links:
@@ -155,6 +166,7 @@
     Institute of Control, Robotics and Systems (ICROS) Annual Conference,
     pp. 567–568
   year: 2026
+  short: "ICROS 2026"
   type: Conference
   url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12952409"
   links:
@@ -168,6 +180,7 @@
   venue: >-
     IEEE International Conference on Robotics and Automation (ICRA), pp. 14707–14713
   year: 2025
+  short: "ICRA 2025"
   type: Conference
   url: "https://doi.org/10.1109/ICRA55743.2025.11128625"
   links:
@@ -183,6 +196,7 @@
   venue: >-
     Institute of Control, Robotics and Systems (ICROS) Annual Conference, pp. 259–260
   year: 2025
+  short: "ICROS 2025"
   type: Conference
   url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12313277"
   links:
@@ -201,6 +215,7 @@
     target="_blank" rel="noopener">Y. Lee</a>
   venue: "arXiv preprint arXiv:2609.38873"
   year: 2026
+  short: "arXiv 2026"
   type: Preprint
   url: "https://arxiv.org/abs/2609.38873"
   links:

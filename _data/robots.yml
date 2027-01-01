@@ -1,6 +1,7 @@
 # Humanoid robots shown on /robots/, most recent first.
+#   full_name / url: optional; shown in brackets after the name, which links to url
 #   orgs:   developer labs/companies, each {text, url}
-#   work:   what I did on the platform, shown as tags
+#   work:   what I did on the platform, shown as a bulleted list
 #   highlights: one-line achievements; `url` is optional
 #   papers: the start of a title in _data/publications.yml; the page looks the
 #           paper up there, so its link and year stay in one place
@@ -14,9 +15,8 @@
     - text: KIST AIR Lab
       url: "https://sites.google.com/view/kist-airlab"
   work:
-    - RL-based Locomotion
-    - Whole-Body Control
-    - System Identification
+    - "Developing reinforcement-learning-based locomotion and whole-body controllers."
+    - "Performing system identification to narrow the sim-to-real gap between the robot and its simulator."
   images:
     - src: "/assets/images/robots/kapex.jpg"
       alt: "Working on the KAPEX humanoid at KIST"
@@ -29,11 +29,9 @@
     - text: BlueRobin
       url: "https://www.bluerobin.co.kr/EN/index.php"
   work:
-    - System Identification
-    - State Estimation
-    - Whole-Body Dynamics Control
-    - Whole-Body Teleoperation
-    - RL-based Locomotion
+    - "Performed system identification and built the state estimation pipeline."
+    - "Developed whole-body dynamics control and whole-body teleoperation."
+    - "Developed reinforcement-learning-based locomotion controllers."
   highlights:
     - text: "Live demonstration at CES 2026 (HUMANOID M.AX Alliance)"
       url: "/projects/"
@@ -44,21 +42,23 @@
     - src: "/assets/images/robots/p73.jpg"
       alt: "With the P-73 humanoid at the CES 2026 booth"
 
-- name: TOCABI
+- name: SNU TOCABI
   full_name: "TOrque Controlled compliAnt BIped"
+  url: "https://ieeexplore.ieee.org/document/10000102/"
   when: "2022.08 – 2026.09"
   orgs:
     - text: SNU DYROS
       url: "https://dyros.snu.ac.kr/"
   work:
-    - Model-based Humanoid Control
-    - Nonlinear Model Predictive Control
-    - Whole-Body Dynamics Control
+    - "Developed model-based humanoid controllers, including nonlinear model predictive control for walking stabilization."
+    - "Developed whole-body dynamics control, including safety-critical whole-body control."
   papers:
     - "Safety-Critical Whole-Body Control for Humanoid Robots"
     - "Phase-based Nonlinear Model Predictive Control"
-    - "Real-Time Whole-Body Model Predictive Control"
+    - "Humanoid Walking Stabilization via Full Stepping Strategy"
     - "A Model Predictive Capture Point Control Framework"
+    - "Real-Time Whole-Body Model Predictive Control"
+    - "Humanoid Walking Stabilization via Model Predictive Control with Step Adjustment"
   images:
     - src: "/assets/images/robots/tocabi.jpg"
       alt: "Working on the legs of the TOCABI humanoid"
