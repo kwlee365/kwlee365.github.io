@@ -20,6 +20,9 @@
   videos:
     - id: "GJuijS5w3gI"
     - id: "nK1mehLySyg"
+  images:
+    - src: "/assets/images/robots/kapex.jpg"
+      alt: "Working on the KAPEX humanoid at KIST"
 
 - name: P-73
   when: "2025.10 – 2026.06"
@@ -44,8 +47,8 @@
     - id: "WV9IMeJSClo"
     - id: "VUrm83OZvyA"
   images:
-    - src: "/assets/images/ces2026/1-booth.jpg"
-      alt: "The P-73 humanoid on the BlueRobin stand at CES 2026"
+    - src: "/assets/images/robots/p73.jpg"
+      alt: "With the P-73 humanoid at the CES 2026 booth"
 
 - name: TOCABI
   full_name: "TOrque Controlled compliAnt BIped"
@@ -65,3 +68,6 @@
   videos:
     - id: "CL3e6qg7Mxk"
     - id: "hKhIB-pB-i8"
+  images:
+    - src: "/assets/images/robots/tocabi.jpg"
+      alt: "Working on the legs of the TOCABI humanoid"

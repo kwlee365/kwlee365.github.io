@@ -41,11 +41,11 @@ permalink: /robots/
       {%- endfor %}
     </ul>
     {%- endif %}
-    {%- if r.videos %}
-    {% include videos.html videos=r.videos label=r.name %}
-    {%- endif %}
     {%- if r.images %}
     {% include gallery.html images=r.images %}
+    {%- endif %}
+    {%- if r.videos %}
+    {% include videos.html videos=r.videos label=r.name %}
     {%- endif %}
   </li>
 {%- endfor %}
