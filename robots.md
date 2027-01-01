@@ -13,6 +13,11 @@ permalink: /robots/
       <span class="entry-when">{{ r.when }}</span>
     </div>
     {%- if r.full_name %}<p class="card-sub">{{ r.full_name }}</p>{% endif %}
+    {%- if r.images %}
+    <div class="robot-photo">
+    {% include gallery.html images=r.images %}
+    </div>
+    {%- endif %}
     <p class="card-sub"><i class="fas fa-building-columns"></i>
       {% for o in r.orgs %}<a href="{{ o.url | escape }}" target="_blank" rel="noopener">{{ o.text }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}
     </p>
@@ -22,7 +27,7 @@ permalink: /robots/
     </div>
     {%- endif %}
     {%- if r.highlights %}
-    <ul>
+    <ul class="robot-highlights">
       {%- for h in r.highlights %}
       <li><i class="fas fa-star"></i>
         {% if h.url %}<a href="{{ h.url | relative_url }}">{{ h.text }}</a>{% else %}{{ h.text }}{% endif %}</li>
@@ -40,9 +45,6 @@ permalink: /robots/
       {%- endfor %}
       {%- endfor %}
     </ul>
-    {%- endif %}
-    {%- if r.images %}
-    {% include gallery.html images=r.images %}
     {%- endif %}
   </li>
 {%- endfor %}

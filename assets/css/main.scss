@@ -401,6 +401,11 @@ a.pill:hover { background: var(--accent); color: #fff; border-color: var(--accen
   margin: 0.7rem 0 0;
 }
 .card ul li .fa-star { color: var(--accent); font-size: 0.75rem; margin-right: 0.2rem; }
+.card ul.robot-highlights { list-style: none; padding-left: 0; }
+.robot-photo .gallery { --shot-h: 480px; margin: 0.6rem 0 0.7rem; }
+@media (max-width: 700px) {
+  .robot-photo .gallery { --shot-h: 340px; }
+}
 
 /* ---------- Click-to-play video ---------- */
 /* A thumbnail stands in for the player until it is clicked, so visiting the
