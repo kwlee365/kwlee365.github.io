@@ -7,7 +7,7 @@
 #           paper up there, so its link and year stay in one place
 #   images: same fields as _data/projects.yml
 
-- name: KAPEX
+- name: KIST KAPEX
   when: "2026.09 – Present"
   orgs:
     - text: KIST ARC
@@ -21,7 +21,7 @@
     - src: "/assets/images/robots/kapex.jpg"
       alt: "Working on the KAPEX humanoid at KIST"
 
-- name: P-73
+- name: BlueRobin P-73
   when: "2025.10 – 2026.06"
   orgs:
     - text: SNU DYROS
