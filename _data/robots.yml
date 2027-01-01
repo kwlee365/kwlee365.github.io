@@ -38,6 +38,7 @@
   papers:
     - "Design of a High-Payload Humanoid Platform"
     - "Contact Force Estimation-Guided Reinforcement Learning"
+    - "Actuator Network for Bipedal Robots"
   images:
     - src: "/assets/images/robots/p73.jpg"
       alt: "With the P-73 humanoid at the CES 2026 booth"
@@ -56,9 +57,11 @@
     - "Safety-Critical Whole-Body Control for Humanoid Robots"
     - "Phase-based Nonlinear Model Predictive Control"
     - "Humanoid Walking Stabilization via Full Stepping Strategy"
+    - "Whole-Body Model Predictive Control with Swing Foot"
     - "A Model Predictive Capture Point Control Framework"
     - "Real-Time Whole-Body Model Predictive Control"
     - "Humanoid Walking Stabilization via Model Predictive Control with Step Adjustment"
+    - "Balance Control of Humanoid Robots Using Control Barrier Functions"
   images:
     - src: "/assets/images/robots/tocabi.jpg"
       alt: "Working on the legs of the TOCABI humanoid"
