@@ -28,7 +28,7 @@ platforms such as <a href="/robots/">TOCABI, P&#8209;73, and KAPEX</a>.
 </p>
 
 <p>
-I received my bachelor's degree (Summa Cum Laude) in Mechanical Engineering from
+Before joining SNU, I received my bachelor's degree (Summa Cum Laude) in Mechanical Engineering from
 Inha University.
 </p>
 
